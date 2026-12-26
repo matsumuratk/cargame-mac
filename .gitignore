@@ -1,0 +1,31 @@
+# secrets: 平文の .env は Git 管理しない
+.env
+.env.*
+*.env
+!.env.example
+
+# Orca worktrees (プロジェクト配下に作成)
+.worktrees/
+
+# 成果物
+output/
+
+# 一時ファイル
+tmp/
+
+# direnv
+.envrc
+.direnv/
+
+# Claude Code のマシンごとの設定 (Remote Control の接頭辞など)
+.claude/settings.local.json
+
+# Python (uv)
+.venv/
+__pycache__/
+
+# OS
+.DS_Store
+
+# ビルド成果物
+build/

@@ -1,0 +1,4 @@
+# Orca プロジェクト設定
+scripts:
+  # worktree 作成時に実行
+  setup: bash scripts/orca-setup.sh
